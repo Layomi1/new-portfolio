@@ -93,7 +93,7 @@ export const projects = [
     id: 8,
     title: "Food Blog",
     description:
-      "A Food blog is implemneted using React , Redux and Tailwind CSS.",
+      "A Food blog is implemented using React , Redux and Tailwind CSS.",
     image: food_blog,
     gitHubUrl: "https://github.com/Layomi1/react-food-blog.git",
     hostedUrl: "https://frontend-rookie-redux-food-blog.netlify.app/",
