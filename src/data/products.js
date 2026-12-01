@@ -11,10 +11,21 @@ import video_call from "../assets/projects/project_4.png";
 import gym_app from "../assets/projects/project_02.png";
 import ecomms from "../assets/projects/project_9.png";
 import tabler from "../assets/projects/tabler.png";
+import therapy_services from "../assets/projects/therapy_services";
 
 export const projects = [
   {
     id: 1,
+    title: "Therapy services",
+    description:
+      "This responsive website is implemented using Next.js,Tailwind CSS, Shadcn UI, and Web3forms API for form submission",
+    image: therapy_services,
+    gitHubUrl: "https://github.com/Layomi1/therapy-services",
+    hostedUrl: "therapy-services.vercel.app",
+    tags: ["Next.js", "Shadcn UI", "Tailwindcss", "API"],
+  },
+  {
+    id: 2,
     title: "Tabler Dashboard",
     description:
       "This responsive dashboard is implemented using React,Tailwind CSS, Shadcn UI, Redux, React-saga and Firebase and json-server",
@@ -24,7 +35,7 @@ export const projects = [
     tags: ["React", "Shadcn UI", "Firebase", "Redux", "Redux-saga"],
   },
   {
-    id: 2,
+    id: 3,
     title: "Refine Dashboard",
     description:
       "Refine dashboard fetches Real time data and consists of Kanban borad, Charts , Upcoming events etc.",
@@ -34,7 +45,7 @@ export const projects = [
     tags: ["Refine React", "Ant Design Chart", "GraphQL"],
   },
   {
-    id: 3,
+    id: 4,
     title: "Admin Dashboard",
     description: "Admin dashboard contains charts, tables and search features",
     image: dashboard,
@@ -43,7 +54,7 @@ export const projects = [
     tags: ["React", "SCSS", "Recharts", "React Query", "API"],
   },
   {
-    id: 4,
+    id: 5,
     title: "Broodl",
     description: "A Mood App that stores your moods all year round.",
     image: broodl,
@@ -59,7 +70,7 @@ export const projects = [
   },
 
   {
-    id: 5,
+    id: 6,
     title: "Shopping Cart",
     description:
       "Shopping Cart implemented using React, Redux and axios for fetching dummy endpoints",
@@ -69,7 +80,7 @@ export const projects = [
     tags: ["React", "Tailwind CSS", "sync-fusion", "API"],
   },
   {
-    id: 6,
+    id: 7,
     title: "Video Call",
     description: "Video call app...",
     image: video_call,
@@ -79,7 +90,7 @@ export const projects = [
   },
 
   {
-    id: 7,
+    id: 8,
     title: "Food Blog",
     description:
       "A Food blog is implemneted using React , Redux and Tailwind CSS.",
@@ -90,7 +101,7 @@ export const projects = [
     tags: ["React", "Redux", "Tailwind CSS", "API"],
   },
   {
-    id: 8,
+    id: 9,
     title: "Gym App",
     description: "A Gym app implemented using React and Tailwind CSS.",
     image: gym_app,
@@ -99,7 +110,7 @@ export const projects = [
     tags: ["React", "Tailwind CSS", "API"],
   },
   {
-    id: 9,
+    id: 10,
     title: "Netflix Clone",
     description:
       "Netflix Clone implemented using React, TypeScript, SASS, Firebase and API",
@@ -109,7 +120,7 @@ export const projects = [
     tags: ["React", "SASS", "TypeScript", "Firebase", "API"],
   },
   {
-    id: 10,
+    id: 11,
     title: "E-commerce store",
     description:
       "An e-commerce store using Stripe for payment and Zustand for state management",
@@ -119,7 +130,7 @@ export const projects = [
     tags: ["Next", "Stripe", "Tailwind CSS", "Zustand", "Shadcn UI"],
   },
   {
-    id: 11,
+    id: 12,
     title: "Animated Image Gallery",
     description: "Simple Animated image gallery",
     image: animated_gallery,
@@ -129,7 +140,7 @@ export const projects = [
   },
 
   {
-    id: 12,
+    id: 13,
     title: "Product Listing",
     description:
       "The Product Listing app. Features includes adding items, increasing and decreasing items in cart",
