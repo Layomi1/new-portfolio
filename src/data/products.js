@@ -11,7 +11,7 @@ import video_call from "../assets/projects/project_4.png";
 import gym_app from "../assets/projects/project_02.png";
 import ecomms from "../assets/projects/project_9.png";
 import tabler from "../assets/projects/tabler.png";
-import therapy_services from "../assets/projects/therapy_services";
+import therapy_services from "../assets/projects/therapy_services.png";
 
 export const projects = [
   {
